@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Subtle circular slate card -->
+    <path
+        android:fillColor="#1E293B"
+        android:pathData="M54,22 A32,32 0 1,0 54,86 A32,32 0 1,0 54,22 Z" />
+
+    <!-- Emerald border ring -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M54,22 A32,32 0 1,0 54,86 A32,32 0 1,0 54,22 Z"
+        android:strokeWidth="2.5"
+        android:strokeColor="#10B981" />
+
+    <!-- Crescent moon (outer c=(50,54) r=18, inner c=(57,54) r=15) -->
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M60.6,39.4 A18,18 0 1,0 60.6,68.6 A15,15 0 1,1 60.6,39.4 Z" />
+
+    <!-- Checkmark accent -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M55,55 L61,61 L73,47"
+        android:strokeWidth="4.2"
+        android:strokeColor="#34D399"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>
