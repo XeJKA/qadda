@@ -1,0 +1,8 @@
+# Android build artifacts & local signing keys
+android/build/
+android/assets/
+android/*.jks
+android/*.keystore
+android/*.idsig
+*.apk
+*.idsig
